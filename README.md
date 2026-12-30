@@ -1,51 +1,40 @@
-# GPA-Calculator
-## ⬇️ Run:
-Run Directly From Your Browser **[Run Now](https://www.programiz.com/online-compiler/1lKJq6pqvXRFz)**. 
+# GPA calculator
 
+A command-line GPA calculator in C++. Enter the credit hours and letter grade of each subject, and it prints your weighted GPA and a rating.
 
-## ⬇️ Download:
-Windows users can download the pre-compiled executable from the **[Latest Release](https://github.com/ibrahimgamal765lt/GPA-Calculator/releases/tag/v1.0.0)**. 
+## Run it
 
-1. Download `GPA Calculator.exe`.
-2. Run the file (Windows might show a "Protected your PC" warning—click "More Info" then "Run anyway").
-https://github.com/ibrahimgamal765lt/GPA-Calculator/releases/tag/v1.0.0
+```bash
+g++ -o gpa "GPA Calculator.cpp"
+./gpa
+```
 
-GPA Calculator (C++)
-A lightweight, console-based GPA calculator built in C++. This tool allows users to input multiple subjects, their respective credit hours, and letter grades to calculate a weighted Grade Point Average (GPA).
+## Example
 
-*********Features********
-Case-Insensitive Input: Automatically converts grades (like 'a' or 'B+') to uppercase.
+```text
+How many subjects? 2
 
-Comprehensive Grading Scale: Supports a full range from A+ (4.0) down to F (0.0).
+Subject 1:
+  Credit hours: 3
+  Letter grade (e.g., A, B+, C): a
 
-Performance Feedback: Provides a motivational status based on the final GPA (e.g., Excellent, Very Good, Good).
+Subject 2:
+  Credit hours: 3
+  Letter grade (e.g., A, B+, C): F
 
-Input Handling: Includes logic to clear the input buffer, ensuring the application remains open to view results when run as a standalone executable.
+Total GPA: 2
+You got Good
+```
 
-***********Technical Implementation************
-Language: C++
+## Grade points
 
-Concepts Used:
+| Grade | Points | Grade | Points |
+| --- | --- | --- | --- |
+| A+, A | 4.0 | C | 2.0 |
+| A- | 3.6 | C- | 1.7 |
+| B+ | 3.3 | D+ | 1.3 |
+| B | 3.0 | D | 1.0 |
+| B- | 2.7 | F | 0.0 |
+| C+ | 2.3 | | |
 
-Functions with string manipulation (toupper).
-
-Conditional logic (if-else chains) for grade mapping.
-
-Loops for multi-subject processing.
-
-Input stream management (cin.ignore and cin.clear) to handle terminal persistence.
-
-**********How to Use**********
-Run the application: Open the .exe file or compile the source code in an IDE like VS Code.
-
-Enter Subject Count: Type the number of subjects you want to calculate.
-
-Input Data: For each subject, enter:
-
-The Credit Hours (e.g., 3).
-
-The Letter Grade (e.g., A-, B, C+).
-
-View Results: The program will display your total weighted GPA and your performance category.
-
-Exit: Press Enter to close the terminal window.
+Grades can be typed in upper or lower case. If a grade or number isn't valid, the program asks again.
